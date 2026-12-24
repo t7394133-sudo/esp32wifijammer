@@ -1,5 +1,9 @@
 # esp32wifijammer
 
+<p align="center">
+  <img src="images/banner.png" alt="esp32wifijammer — ESP32-WROOM-32 Wi-Fi Penetration Testing Tool" width="100%">
+</p>
+
 ESP32 mikrokontrolleri asosidagi Wi-Fi penetration testing vositasi — faqat o‘quv va tadqiqot maqsadida.
 ESP32-based Wi-Fi penetration testing tool — for educational and research purposes only.
 
@@ -38,6 +42,7 @@ Boshqa qismlar **kerak emas** — faqat ESP32 platasi va micro-USB kabel.
 esp32wifijammer/
 ├── README.md
 ├── images/
+│   ├── banner.png       # Loyiha banneri
 │   ├── esp32.png        # ESP32 platasi
 │   └── esp32-usb.png    # USB kabel ulangan ESP32
 └── code/
@@ -126,6 +131,7 @@ No other components are required — just the ESP32 board and a micro-USB cable.
 esp32wifijammer/
 ├── README.md
 ├── images/
+│   ├── banner.png       # Project banner
 │   ├── esp32.png        # ESP32 board
 │   └── esp32-usb.png    # ESP32 with USB cable plugged in
 └── code/
