@@ -9,6 +9,9 @@ ESP32-based Wi-Fi penetration testing tool — for educational and research purp
 >
 > This device is intended solely for educational and learning purposes. Use it only on networks you own or have explicit permission to test. Any illegal use or tampering is your own responsibility; we bear no liability!
 
+⭐ **Agar loyiha sizga foydali bo‘lsa, GitHub’da yulduzcha (Star) qo‘yib qo‘ying — bu loyihaning rivojlanishiga va boshqalarga topilishiga yordam beradi!**
+⭐ **If you find this project useful, please consider starring the repo — it helps the project grow and reach more people!**
+
 ---
 
 ## 🇺🇿 O‘zbekcha
@@ -95,7 +98,7 @@ esptool.py --port COMx --baud 115200 write_flash \
 
 ### Litsenziya va mualliflik
 
-Loyiha MIT litsenziyasi asosida tarqatiladi. Asl loyiha: [esp32-wifi-penetration-tool](https://github.com/risinek/esp32-wifi-penetration-tool) — © 2021 risinek.
+Loyiha MIT litsenziyasi asosida tarqatiladi (batafsil: [LICENSE](LICENSE)). Asl loyiha: [esp32-wifi-penetration-tool](https://github.com/risinek/esp32-wifi-penetration-tool) — © 2021 risinek.
 
 ---
 
@@ -183,4 +186,4 @@ esptool.py --port COMx --baud 115200 write_flash \
 
 ### License and credits
 
-This project is distributed under the MIT License. Original project: [esp32-wifi-penetration-tool](https://github.com/risinek/esp32-wifi-penetration-tool) — © 2021 risinek.
+This project is distributed under the MIT License (see [LICENSE](LICENSE) for details). Original project: [esp32-wifi-penetration-tool](https://github.com/risinek/esp32-wifi-penetration-tool) — © 2021 risinek.
